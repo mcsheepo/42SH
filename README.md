@@ -6,7 +6,7 @@ A robust, POSIX-compliant shell built from scratch in C.
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **AST-Driven Engine:** Commands are parsed into an Abstract Syntax Tree, guaranteeing priority rules (like `;`, `|`, `&&`) are strictly followed without crashing the interpreter.
 * **Modular Architecture:** New features can be "plugged" into the parser without modifying the core engine, preventing regression bugs.
@@ -17,7 +17,7 @@ A robust, POSIX-compliant shell built from scratch in C.
 
 ---
 
-## 🛠️ Architecture
+## Architecture
 
 Unlike monolithic shells, 42sh processes input through a strict pipeline:
 1. **Lexer:** Tokenizes the raw input string into manageable, semantic chunks.
@@ -27,7 +27,7 @@ Unlike monolithic shells, 42sh processes input through a strict pipeline:
 
 ---
 
-## 📦 Installation & Usage
+## Installation & Usage
 
 ### Prerequisites
 * GCC or Clang
